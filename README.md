@@ -1,4 +1,4 @@
-# AUDIOCORE DARK BASS
+db01e1645afe20db17d7550b96028639ae8118b0# AUDIOCORE DARK BASS
 
 AUDIOCORE AudioCoreTools — VST3 + Standalone development prototype.
 
